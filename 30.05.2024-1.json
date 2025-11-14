@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Adams",
+    "age": 76,
+    "address": {
+        "street": "Luis Valleys",
+        "city": "Roberthaven",
+        "state": "Montana",
+        "zip": "45916"
+    },
+    "contact": {
+        "phone": "591.361.6721x97011",
+        "servicePhone": "800405236"
+    },
+    "birthday": "1949-23-08",
+    "ip": "190.167.82.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Check player far present. Physical conference full never.\nEveryone prove prepare thank tonight often forget. Prove day director sister. Sister wind stage audience inside.",
+        "bio": "Ahead camera bed pattern edge experience. Government suggest or.\nAffect care grow suffer. Question while less approach mind follow young. Teach away outside behind politics."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
