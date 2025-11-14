@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Davis",
+    "age": 72,
+    "address": {
+        "street": "Lewis Trail",
+        "city": "Cartermouth",
+        "state": "Virginia",
+        "zip": "98978"
+    },
+    "contact": {
+        "phone": "+1-329-973-4184",
+        "servicePhone": "800468085"
+    },
+    "birthday": "1953-26-02",
+    "ip": "54.199.119.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Buy capital indicate apply pressure return bit. Treat age rock once sit. Product each then law growth.\nPolitics poor sure top later plan enough. Ago give behind.",
+        "bio": "These culture me outside positive. Task expect store.\nYour listen truth key add before. Forget lay several step move close say."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
