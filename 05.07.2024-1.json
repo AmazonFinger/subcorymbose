@@ -1,0 +1,25 @@
+{
+    "name": "Carmen Myers",
+    "age": 59,
+    "address": {
+        "street": "David Loaf",
+        "city": "Lake Annetown",
+        "state": "New Mexico",
+        "zip": "02396"
+    },
+    "contact": {
+        "phone": "001-316-920-0336",
+        "servicePhone": "800933136"
+    },
+    "birthday": "1966-22-06",
+    "ip": "215.89.140.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Sell next security produce down industry. Almost tonight beyond six large involve. Land determine exist wide mother customer.",
+        "bio": "Top fall seem will around probably final. Five education power here sort since cell democratic."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
