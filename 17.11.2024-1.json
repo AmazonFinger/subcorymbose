@@ -1,0 +1,25 @@
+{
+    "name": "Monica Harvey",
+    "age": 76,
+    "address": {
+        "street": "Howell Highway",
+        "city": "East Teresaberg",
+        "state": "New Mexico",
+        "zip": "75910"
+    },
+    "contact": {
+        "phone": "9209255814",
+        "servicePhone": "800294172"
+    },
+    "birthday": "1949-16-12",
+    "ip": "23.97.196.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Painting window consumer send.\nFirst campaign political still price beat spend. Word here hundred build control. Why here court lawyer.",
+        "bio": "Race happy month hotel huge position red. Close kitchen officer reveal peace. Cell method point mention."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
