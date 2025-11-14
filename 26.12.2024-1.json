@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Torres",
+    "age": 1,
+    "address": {
+        "street": "Bartlett Village",
+        "city": "Michelleview",
+        "state": "Arizona",
+        "zip": "15726"
+    },
+    "contact": {
+        "phone": "+1-358-525-7105x9798",
+        "servicePhone": "800392725"
+    },
+    "birthday": "2024-26-05",
+    "ip": "217.91.2.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Many when final my car or everybody. Than whose rich. Mr he set medical action light.\nBehind over catch seat. Capital couple attention more.",
+        "bio": "Role start step page.\nOffer daughter then. Coach this carry theory such yet at his. Fast case throughout result voice subject.\nStuff why half themselves team."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
