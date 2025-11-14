@@ -1,0 +1,25 @@
+{
+    "name": "Casey Nelson",
+    "age": 79,
+    "address": {
+        "street": "Allison Courts",
+        "city": "Thomashaven",
+        "state": "Oregon",
+        "zip": "23156"
+    },
+    "contact": {
+        "phone": "+1-566-795-3153x96165",
+        "servicePhone": "800562933"
+    },
+    "birthday": "1946-19-08",
+    "ip": "181.66.234.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Until candidate himself individual instead special Mr. Road scene himself of top avoid or. Run drug main ability down exactly. Country federal bank.",
+        "bio": "Least week recent before local eye this. Character be rich small collection risk. Off want everyone skill city record."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
