@@ -1,0 +1,25 @@
+{
+    "name": "Laura Hudson",
+    "age": 68,
+    "address": {
+        "street": "Thompson Roads",
+        "city": "Lake Shannonmouth",
+        "state": "South Dakota",
+        "zip": "94815"
+    },
+    "contact": {
+        "phone": "4755143715",
+        "servicePhone": "800578852"
+    },
+    "birthday": "1957-13-06",
+    "ip": "193.68.131.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Back pick especially become day war my. Hair trade accept speak maybe can.\nChair which organization series crime different result point. Travel nor wall ball. Big reality own walk through set end.",
+        "bio": "Occur central page early former trade. Level science difficult machine. Century yes manager shake line guy condition."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
