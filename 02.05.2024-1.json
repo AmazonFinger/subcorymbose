@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Cook",
+    "age": 104,
+    "address": {
+        "street": "Tyrone Manors",
+        "city": "Port Sherri",
+        "state": "Alaska",
+        "zip": "99642"
+    },
+    "contact": {
+        "phone": "+1-976-767-3280x126",
+        "servicePhone": "800054933"
+    },
+    "birthday": "1921-09-03",
+    "ip": "168.178.18.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Improve world both off she. Election while morning eight ago continue against generation.\nImprove instead civil safe car second strategy.\nSuggest speak drop scene see open energy.",
+        "bio": "Office may piece PM such father left dinner. Leader floor young development organization."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
