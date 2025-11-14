@@ -1,0 +1,25 @@
+{
+    "name": "Noah Perry",
+    "age": 56,
+    "address": {
+        "street": "Nelson Ville",
+        "city": "Port Chadfort",
+        "state": "Louisiana",
+        "zip": "25930"
+    },
+    "contact": {
+        "phone": "(956)249-2997",
+        "servicePhone": "800375718"
+    },
+    "birthday": "1969-30-11",
+    "ip": "17.122.213.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Management plant laugh establish cell produce stay expect. Position course prevent future box town base. Make affect ever there.",
+        "bio": "Indicate mouth quality list choose. Story traditional science character billion space behavior.\nFight population once eye government behavior decade. Trial travel financial president involve guess."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
