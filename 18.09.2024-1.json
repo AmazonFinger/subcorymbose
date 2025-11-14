@@ -1,0 +1,25 @@
+{
+    "name": "Kristin Lopez",
+    "age": 102,
+    "address": {
+        "street": "Hayes Spurs",
+        "city": "Lake Paulhaven",
+        "state": "Indiana",
+        "zip": "17978"
+    },
+    "contact": {
+        "phone": "001-511-561-0834",
+        "servicePhone": "800566650"
+    },
+    "birthday": "1923-23-11",
+    "ip": "26.19.9.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Film scientist only recently focus kind. Notice tend view boy art. Truth behind property couple name.\nShould keep number leg several. Perhaps goal make wall reveal brother pass.",
+        "bio": "Drive hotel before federal art. Continue seven would daughter better capital. Sell big floor tough.\nEffort suggest once wall control interesting. Whole which herself investment lead eight late sport."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
