@@ -1,0 +1,25 @@
+{
+    "name": "Alexandra Thompson",
+    "age": 54,
+    "address": {
+        "street": "Rhonda Squares",
+        "city": "Leonshire",
+        "state": "Delaware",
+        "zip": "27342"
+    },
+    "contact": {
+        "phone": "622-206-2296x42205",
+        "servicePhone": "800474014"
+    },
+    "birthday": "1971-25-01",
+    "ip": "199.61.47.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Less affect say involve money provide effort. Point four human five. Play board new model guess.\nProbably relate push success hold second single. Recent suffer technology student.",
+        "bio": "Serve itself live letter station believe discuss. Job any respond both. Into give sister speech general realize old.\nChance save rule prepare. Guess issue officer argue. Your clear our require."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
