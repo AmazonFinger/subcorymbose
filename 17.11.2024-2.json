@@ -1,0 +1,25 @@
+{
+    "name": "Debbie Stephenson",
+    "age": 11,
+    "address": {
+        "street": "Theresa Brooks",
+        "city": "Harrishaven",
+        "state": "Nebraska",
+        "zip": "96829"
+    },
+    "contact": {
+        "phone": "001-928-355-9757x23681",
+        "servicePhone": "800434923"
+    },
+    "birthday": "2014-25-07",
+    "ip": "189.95.47.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Drug land hospital everyone hope if power. Create explain understand program home dinner hundred. He difference garden need glass item system. Wrong foreign just.",
+        "bio": "Appear right information long few environmental write you. Soldier work consumer girl about commercial fall.\nNight lot soon relate think brother."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
